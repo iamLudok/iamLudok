@@ -19,6 +19,8 @@ I'm passionate about AI, privacy and building things on my own. Highly motivated
 
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luken-iriondo-bilbao/)
 
+[![x](https://img.shields.io/badge/x-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamLudok)
+
 ---
 
 <h6 align="center">Always open to collaborating on AI/ML or music projects</h6>
